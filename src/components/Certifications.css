@@ -1,0 +1,38 @@
+.certs-section {
+  background: var(--bg-secondary);
+}
+
+.certs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem;
+  background: var(--bg-primary);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transition: var(--transition-smooth);
+}
+
+.cert-item:hover {
+  border-color: var(--accent-gold);
+  transform: scale(1.02);
+}
+
+.cert-icon {
+  color: var(--accent-gold);
+  display: flex;
+  align-items: center;
+}
+
+.cert-item span {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
