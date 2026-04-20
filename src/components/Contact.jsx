@@ -30,8 +30,8 @@ const Contact = () => {
           <div className="contact-socials">
             <h3 className="social-title">Follow Me</h3>
             <div className="social-links">
-              <a href="https://linkedin.com/in/divyashree-v" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-              <a href="https://github.com/divyashree-v" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/divyashree-v-1245a71b8/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+              <a href="https://github.com/divya280" target="_blank" rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
         </div>

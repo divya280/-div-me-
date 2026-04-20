@@ -3,10 +3,9 @@ import './Skills.css';
 
 const Skills = () => {
   const technicalSkills = [
-    'Python', 'C', 'NumPy', 'Pandas', 'OpenCV', 'Streamlit', 
-    'MongoDB', 'SQL', 'HTML', 'CSS', 'JS', 'React.js', 
-    'Node.js', 'Express.js', 'REST APIs', 'Postman', 
-    'Git', 'GitHub', 'VS Code', 'Jira', 'Figma'
+    'Python', 'C', "Java",'SQL','HTML','CSS','Javascript','React.js',
+    'Node.js','Postman','MongoDB','Github','Figma','VSCode',
+    'Firebase','Numpy','Pandas','OpenCV','Streamlit','Jira'
   ];
 
   const nonTechnicalSkills = [
@@ -20,7 +19,7 @@ const Skills = () => {
         <h2 className="section-title">Skills</h2>
         <div className="skills-grid">
           <div className="skills-column">
-            <h3 className="column-title">Technical</h3>
+            <h3 className="column-title">Technical Skills</h3>
             <div className="skills-list">
               {technicalSkills.map((skill, index) => (
                 <div key={index} className="skill-badge">{skill}</div>
@@ -28,7 +27,7 @@ const Skills = () => {
             </div>
           </div>
           <div className="skills-column">
-            <h3 className="column-title">Non-Technical</h3>
+            <h3 className="column-title">Soft Skills</h3>
             <div className="skills-list">
               {nonTechnicalSkills.map((skill, index) => (
                 <div key={index} className="skill-badge accent">{skill}</div>

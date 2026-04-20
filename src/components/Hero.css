@@ -52,12 +52,10 @@
 
 .hero-social {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   gap: 1.5rem;
-  position: absolute;
-  right: 0;
-  top: 50%;
-  transform: translateY(-50%);
+  margin-top: 2rem;
+  position: static;
 }
 
 .social-icon {
@@ -76,7 +74,7 @@
   background: var(--bg-accent);
   border-color: var(--accent-gold);
   color: var(--accent-gold);
-  transform: translateX(-5px);
+  transform: translateY(-5px); /* Changed from translateX to translateY for horizontal hover */
 }
 
 @media (max-width: 992px) {

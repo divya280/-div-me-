@@ -4,15 +4,22 @@ import './Experience.css';
 const Experience = () => {
   const experiences = [
     {
+      company: "Neuroclarity.AI",
+      role: "Software Developer Intern",
+      period:"Present",
+      desc:"Working on building Web Applications for NeuroScience related projects."
+    },
+
+    {
       company: "6s Consulting Pvt Ltd",
       role: "AI Product Developer Intern",
-      period: "Present",
-      desc: "Working on MERN stack HRMS, Figma UI designs, LangChain AI workflows, and following Agile Scrum methodology."
+      period: "July 2025 - August 2025",
+      desc: "Worked on MERN stack HRMS, Figma UI designs, LangChain AI workflows, and following Agile Scrum methodology."
     },
     {
       company: "NSIC, Ekkaduthangal",
       role: "Web Development Intern",
-      period: "Previous",
+      period: "July 2024 - August 2024",
       desc: "Gained hands-on experience in building and maintaining web applications during the internship."
     }
   ];
@@ -23,6 +30,12 @@ const Experience = () => {
       org: "Webign Developers",
       period: "Feb 2025 – Present",
       desc: "Leading a team of developers to build innovative web solutions."
+    },
+    {
+      role: "Advisor",
+      org: "Web Development Domain - Tech Society",
+      period:"August 2025 - Present",
+      
     },
     {
       role: "Vice-President",

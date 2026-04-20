@@ -3,23 +3,18 @@ import './Projects.css';
 
 const Projects = () => {
   const projects = [
-    {
-      title: "FortiTwin – AI Secure Interview Platform",
-      tech: ["React", "Node.js", "MongoDB", "LangChain", "Python"],
-      desc: "AI-powered interview evaluator with secure proctoring, emotion tracking, webcam monitoring, and JD-matching using LangChain. Built responsive UI with React and Tailwind.",
-      link: "#"
-    },
+    
     {
       title: "QuickAid – Smart Ambulance Dispatch",
-      tech: ["React", "Node.js", "Express", "Google Maps API"],
+      tech: ["React", "Node.js", "Express", "LEAFLET.JS"],
       desc: "Developed an MVP of a smart ambulance dispatch system to optimize routing and hospital selection using real-time ER capacity data.",
-      link: "#"
+      link: "https://github.com/divya280/QuickAid"
     },
     {
       title: "Personal Finance Tracker",
       tech: ["React.js", "Node.js", "MongoDB", "REST APIs"],
       desc: "Web application to track income, expenses, and savings with transaction management, expense categorization, and visual dashboards for monthly spending analysis.",
-      link: "#"
+      link: "https://github.com/divya280/FinanceTracker"
     }
   ];
 
